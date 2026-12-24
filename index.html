@@ -3,75 +3,165 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shirshak K.C | Digital Marketing</title>
-<meta name="description" content="Portfolio of Shirshak K.C, a digital marketer in Lalitpur working on SEO, social media and web content.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<title>Shirshak KC | Digital Marketing &amp; SEO Specialist in Kathmandu</title>
+<meta name="description" content="Shirshak KC is a digital marketing and SEO freelancer in Kathmandu offering keyword research, SEO audits, content optimization and social media marketing.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f8fc;--ink:#141a33;--muted:#515a78;--blue:#2341d6;--line:#d6daea;--hl:#ffe66b;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#10142a;--ink:#eef0fa;--muted:#aab2d0;--blue:#94a8ff;--line:#2c3356;--hl:#6b5a00;color-scheme:dark}}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:1.05rem/1.65 'Bricolage Grotesque',system-ui,sans-serif}
-.wrap{max-width:52rem;margin:auto;padding:0 1.25rem}
-a{color:var(--blue);text-underline-offset:.2em}
-nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.75rem;padding-top:1.25rem;padding-bottom:1.25rem}
-nav div{display:flex;gap:1.25rem}
-header{padding-top:4rem;padding-bottom:4rem}
-h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.08;letter-spacing:-.02em;margin-bottom:1.25rem}
-h1 span{background:linear-gradient(transparent 62%,var(--hl) 62%)}
-header p{max-width:36rem;color:var(--muted);margin-bottom:1.75rem}
-.btn{display:inline-block;background:var(--ink);color:var(--bg);padding:.7rem 1.2rem;border-radius:.4rem;text-decoration:none;margin:0 1rem .5rem 0}
-section{border-top:1px solid var(--line);padding:3rem 0}
-h2{font-size:1.7rem;margin-bottom:1.25rem}
-h3{font-size:1.15rem;margin-top:1.25rem}
-ul{padding-left:1.1rem}
-.muted{color:var(--muted)}
-footer{padding:2rem 0;color:var(--muted);font-size:.9rem}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(color-mix(in srgb,var(--bg) 85%,transparent),color-mix(in srgb,var(--bg) 85%,transparent)),url("backgroud.JPG") center/cover no-repeat}
+:root{--bg:#f8f9fc;--card:#fff;--navy:#0c1a3d;--blue:#2457e6;--text:#4c5674;--line:#e1e6f2;--tint:#eaf0ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--text);font:1.02rem/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;color:var(--navy);line-height:1.2;letter-spacing:-.02em}
+h1{font-size:clamp(2.1rem,5vw,3.5rem);margin-bottom:1.2rem}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin-bottom:2rem}
+h3{font-size:1.1rem;margin-bottom:.5rem}
+a{color:var(--blue)}
+.wrap{width:min(68rem,100% - 2.5rem);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(248,249,252,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;padding:1rem 0}
+nav a{text-decoration:none;color:var(--navy);font-weight:500;margin-right:1rem}
+section{padding:4.5rem 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:3rem;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1.25rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.5rem;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(12,26,61,.09)}
+.icon{display:inline-grid;place-items:center;width:2.8rem;height:2.8rem;border-radius:.8rem;background:var(--tint);font-size:1.3rem;margin-bottom:1rem}
+.btn{display:inline-block;border:2px solid var(--navy);border-radius:2rem;padding:.7rem 1.6rem;margin:1.5rem .6rem 0 0;background:var(--navy);color:#fff;font:600 1rem Figtree,sans-serif;text-decoration:none;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.alt{background:transparent;color:var(--navy)}
+.btn.alt:hover{background:var(--navy);color:#fff}
+.photo{aspect-ratio:4/5;width:min(100%,22rem);margin:auto;border-radius:11rem 11rem 1.5rem 1.5rem;background:linear-gradient(160deg,var(--tint),#c9d8ff);display:grid;place-items:center;overflow:hidden;color:var(--navy);font:700 4rem Sora,sans-serif}
+.photo img{width:100%;height:100%;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none}
+.chips li{background:var(--card);border:1px solid var(--line);border-radius:2rem;padding:.55rem 1.1rem;color:var(--navy);font-weight:500}
+.thumb{height:9rem;margin:-1.5rem -1.5rem 1.25rem;border-radius:1rem 1rem 0 0;background:var(--tint);display:grid;place-items:center;font-size:2.5rem}
+.meta{margin-top:.8rem;font-size:.93rem}
+.meta b{color:var(--navy)}
+.dark{background:var(--navy);color:#c5cde6}
+.dark h2,.dark h3{color:#fff}
+.dark a{color:#9db8ff}
+ul.list{padding-left:1.2rem}
+form{display:grid;gap:.8rem;background:var(--card);padding:1.5rem;border-radius:1rem}
+label{color:var(--navy);font-weight:600}
+input,textarea{display:block;width:100%;margin-top:.3rem;padding:.75rem;border:1px solid var(--line);border-radius:.6rem;font:inherit}
+form .btn{margin:0}
+footer{padding:2rem 0;text-align:center;font-size:.9rem}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.js .reveal.show{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<nav class="wrap"><strong>Shirshak K.C</strong><div><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<header><nav class="wrap"><a href="#top">Shirshak KC</a><div><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav></header>
 
-<header class="wrap">
-<h1>I help brands <span>get found</span> and stay active online.</h1>
-<p>I’m Shirshak, a digital marketer in Lalitpur, Nepal. I work on SEO, social media and website content, and I’m open to internships, entry-level roles and freelance projects.</p>
-<a class="btn" href="mailto:kcshirsak@gmail.com">Email me</a>
-<a href="https://www.linkedin.com/in/shirshak-k-c-a59b803a9/">View my LinkedIn</a>
-</header>
-
-<main class="wrap">
-<section id="work">
-<h2>Work</h2>
-<h3>Social media and web content, Jibiko Media</h3>
-<p class="muted">June 2026 to present</p>
-<ul><li>Plan and post content across social media platforms.</li><li>Maintain and update website content so it stays current and accurate.</li></ul>
-<h3>Search engine optimization</h3>
-<p>Improving how websites appear in search results, supported by web analytics to see what visitors do.</p>
-<h3>Freelancing</h3>
-<p>Available for SEO, social media management and content updates. <a href="#contact">Tell me about your project.</a></p>
+<main id="top">
+<section class="wrap two">
+<div>
+<h1>Helping Businesses Grow Online Through SEO &amp; Digital Marketing.</h1>
+<p>I’m Shirshak KC, a Digital Marketing &amp; SEO Specialist based in Kathmandu, Nepal. I help small businesses get found on search and connect with the right people.</p>
+<a class="btn" href="#contact">Hire Me</a><a class="btn alt" href="#projects">View My Work</a>
+</div>
+<!-- Photo: replace "SK" with  -->
+<div class="photo" aria-label="Profile photo placeholder"><img src="pic.jpg" alt="Portrait of Shirshak KC"></div>
 </section>
 
-<section id="skills">
-<h2>Skills</h2>
-<p>SEO, social media marketing, Google Ads, web analytics, Canva and digital marketing.</p>
-<p class="muted">Also: communication, leadership, teamwork, problem solving, event coordination and negotiation.</p>
+<section id="about" class="wrap reveal">
+<h2>About me</h2>
+<div class="two">
+<p>I’m passionate about digital marketing, especially SEO, content marketing, keyword research and online business growth. I enjoy finding what people search for and creating useful content that answers it.</p>
+<p>I built my skills through my BIM studies, a digital marketing course and an SEO internship at Prixa Digital. I work carefully, explain things in plain language and keep learning as search changes.</p>
+</div>
 </section>
 
-<section>
-<h2>Education and certification</h2>
-<h3>Digital Marketing 360, Broadway Infosys</h3>
-<p class="muted">Completed July 2026</p>
-<h3>Bachelor of Information Management, Orchid International College</h3>
-<p class="muted">2022 to present, 8th semester</p>
-<h3>Higher Secondary (+2), Gaurishankar College</h3>
+<section id="services" class="wrap reveal">
+<h2>How I can help</h2>
+<div class="grid">
+<article class="card"><span class="icon">🔍</span><h3>Search Engine Optimization</h3><p>A clear plan to improve your visibility in search results.</p></article>
+<article class="card"><span class="icon">🔑</span><h3>Keyword Research</h3><p>Find the terms your customers actually search for.</p></article>
+<article class="card"><span class="icon">📄</span><h3>On-Page SEO</h3><p>Better titles, headings, links and page structure.</p></article>
+<article class="card"><span class="icon">⚙️</span><h3>Technical SEO</h3><p>Basic checks for indexing, speed and mobile issues.</p></article>
+<article class="card"><span class="icon">🔗</span><h3>Off-Page SEO</h3><p>Relevant listings and honest link-building outreach.</p></article>
+<article class="card"><span class="icon">✍️</span><h3>Content Writing &amp; Optimization</h3><p>Helpful, readable content built around search intent.</p></article>
+<article class="card"><span class="icon">📱</span><h3>Social Media Marketing</h3><p>Planned, consistent posts that keep your brand active.</p></article>
+<article class="card"><span class="icon">📋</span><h3>Website SEO Audits</h3><p>A prioritized list of what to fix and why.</p></article>
+</div>
 </section>
 
-<section id="contact">
-<h2>Contact</h2>
-<p>Email <a href="mailto:kcshirsak@gmail.com">kcshirsak@gmail.com</a> or message me on <a href="https://www.linkedin.com/in/shirshak-k-c-a59b803a9/">LinkedIn</a>.</p>
+<section class="wrap reveal">
+<h2>Skills and tools</h2>
+<ul class="chips"><li>Keyword Research</li><li>SEO Optimization</li><li>Competitor Analysis</li><li>Content Optimization</li><li>Google Search Console</li><li>Google Analytics 4</li><li>WordPress</li><li>Canva</li><li>Basic Technical SEO</li></ul>
+</section>
+
+<section id="projects" class="wrap reveal">
+<h2>Projects</h2>
+<!-- To add an image: put <img src="..." alt="..."> inside .thumb. Add only real, verifiable results. -->
+<div class="grid">
+<article class="card"><div class="thumb">🔑</div><h3>SEO keyword research</h3><p>Grouping keywords by search intent to plan content.</p><p class="meta"><b>Tools:Semrush Keyword Magic Tool,Semrush Keyword Magic Tool,Ahrefs Free Keyword Generator</b>Ahrefs Free Keyword Generator<br><b>Result:</b> [Add your real outcome]</p></article>
+<article class="card"><div class="thumb">📋</div><h3>Website SEO audit</h3><p>Reviewing a site’s technical and on-page issues.</p><p class="meta"><b>Tools:</b>Ahrefs Free Keyword Generator, Google Search Console & PageSpeed Insights,<br><b>Result:</b> [Add your real outcome]</p></article>
+<article class="card"><div class="thumb">✍️</div><h3>Blog content optimization</h3><p>Improving structure, clarity and keyword focus.</p><p class="meta"><b>Tools:</b> [Add tools used]<br><b>Result:</b> [Add your real outcome]</p></article>
+<article class="card"><div class="thumb">📄</div><h3>On-page SEO improvements</h3><p>Updating titles, descriptions, headings and links.</p><p class="meta"><b>Tools:</b> [Add tools used]<br><b>Result:</b> [Add your real outcome]</p></article>
+<article class="card"><div class="thumb">📣</div><h3>Digital marketing campaign</h3><p>Planning content and channels around one goal.</p><p class="meta"><b>Tools:</b> [Add tools used]<br><b>Result:</b> [Add your real outcome]</p></article>
+</div>
+</section>
+
+<section id="experience" class="wrap reveal">
+<h2>Experience and certifications</h2>
+<div class="two" style="align-items:start">
+<article class="card"><h3>SEO Intern, Prixa Digital</h3><p>[Add dates]</p>
+<!-- Edit these so they match exactly what you did -->
+<ul class="list"><li>Researched keywords and reviewed competitors.</li><li>Helped with on-page SEO and content updates.</li><li>Checked website performance and SEO issues.</li><li>Learned how SEO tasks fit into a client’s goals.</li></ul></article>
+<div class="grid" style="grid-template-columns:1fr">
+<article class="card"><h3>Digital Marketing 360</h3><p>Broadway Infosys, completed July 2026</p></article>
+<article class="card"><h3>Bachelor in Information Management (BIM)</h3><p>Orchid International College, 2022 to present</p></article>
+<article class="card"><h3>Next certification</h3><p>[Add it here once completed]</p></article>
+</div>
+</div>
+</section>
+
+<section id="contact" class="dark">
+<div class="wrap two" style="align-items:start">
+<div>
+<h2>Let’s grow your business online</h2>
+<p>I’m available for freelance SEO, content and social media work. Tell me what you need.</p>
+<p class="meta">Email: <a id="mail" href="#"></a><br>WhatsApp: <a id="wa" href="#" target="_blank" rel="noopener">Message me</a><br>LinkedIn: <a href="https://www.linkedin.com/in/shirshak-k-c-a59b803a9/" target="_blank" rel="noopener">Shirshak K.C</a></p>
+</div>
+<form id="form">
+<label>Name<input name="name" required></label>
+<label>Email<input name="email" type="email" required></label>
+<label>How can I help?<textarea name="message" rows="4" required></textarea></label>
+<button class="btn" type="submit">Open email to send</button>
+</form>
+</div>
 </section>
 </main>
-<footer class="wrap">© 2026 Shirshak K.C</footer>
+<footer class="wrap">© 2026 Shirshak KC, Kathmandu, Nepal</footer>
+
+<script>
+// Change these two lines to your real details
+const EMAIL = "your.email@example.com";
+const WHATSAPP = "9779861071332"; // country code + number, digits only
+
+const mail = document.getElementById("mail");
+mail.textContent = EMAIL;
+mail.href = "mailto:" + EMAIL;
+document.getElementById("wa").href = "https://wa.me/" + WHATSAPP;
+
+document.getElementById("form").addEventListener("submit", e => {
+  e.preventDefault();
+  const d = new FormData(e.target);
+  location.href = "mailto:" + EMAIL +
+    "?subject=" + encodeURIComponent("Project enquiry from " + d.get("name")) +
+    "&body=" + encodeURIComponent(d.get("message") + "\n\nReply to: " + d.get("email"));
+});
+
+if ("IntersectionObserver" in window) {
+  document.documentElement.classList.add("js");
+  const io = new IntersectionObserver(items => items.forEach(i => {
+    if (i.isIntersecting) { i.target.classList.add("show"); io.unobserve(i.target); }
+  }), { threshold: 0.05 });
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+}
+</script>
 </body>
 </html>
